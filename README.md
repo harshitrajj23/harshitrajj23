@@ -1,110 +1,81 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=190&section=header&text=HARSHIT%20RAJ&fontSize=52&fontColor=58A6FF&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20%7C%20Backend%20Engineering&descSize=16&descAlignY=65&descColor=c9d1d9" width="100%" />
-
-<br/>
-
-<a href="https://harshit-s-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:hr9199274@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-c9d1d9?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<!-- 🎬 HERO — Naruto-style shinobi intro -->
+<img src="./hero.svg?v=1" alt="Hi, I'm Harshit Raj — Full-Stack Developer & AI/ML Engineer" width="100%"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+things+that+solve+real+problems;Exploring+AI%2FML+and+backend+systems;Learning+by+building+and+shipping" />
+<img src="./team7-dance.gif" alt="Team 7 chibi dance" width="260"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=harshitrajj23&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
+<!-- 🍥 MY NINJA WAY -->
+<img src="./ninja-way.svg?v=1" alt="My ninja way — what I build" width="100%"/>
+
+<br/><br/>
+
+<!-- 🔦 JUTSU ARSENAL -->
+<img src="./jutsu-stack.svg?v=1" alt="Jutsu arsenal — tech stack" width="100%"/>
+
+<br/><br/>
+
+<!-- 🪪 NINJA REGISTRATION + MISSION DASHBOARD -->
+<img src="./ninja-id.svg?v=1" alt="Ninja registration card and mission dashboard" width="100%"/>
+
+<br/><br/>
 
 </div>
 
----
+## 🍥 S-Rank Missions
 
-## `whoami`
+<table>
+<tr><th>Mission</th><th>What it is</th><th>Jutsu used</th><th align="center">Commits</th></tr>
+<tr><td><a href="https://github.com/harshitrajj23/Nexus"><b>Nexus</b></a></td><td>Temporal graph security intelligence detecting multi-step AI agent attack trajectories</td><td><code>Python</code> <code>C++17</code> <code>FastAPI</code> <code>React</code></td><td align="center"><b>18</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/VoiceRag"><b>VoiceRag</b></a></td><td>Sub-200ms voice-enabled RAG pipeline with hybrid retrieval &amp; triple guardrails</td><td><code>Python</code> <code>Sarvam AI</code> <code>RAG</code></td><td align="center"><b>5</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/NeuroAdapt"><b>NeuroAdapt</b></a></td><td>AI-powered pediatric tele-rehabilitation platform with adaptive difficulty &amp; speech assessment (<a href="https://neuro-adapt-five.vercel.app">live</a>)</td><td><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code></td><td align="center"><b>14</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/MediAI"><b>MediAI</b></a></td><td>Autonomous multi-agent clinical intelligence platform for primary healthcare (<a href="https://medi-ai-blush.vercel.app">live</a>)</td><td><code>JavaScript</code> <code>Python</code> <code>Multi-Agent</code></td><td align="center"><b>19</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/Verdion"><b>Verdion</b></a></td><td>Auditable regulatory decision infrastructure with multi-agent forecasting &amp; Ethereum verification</td><td><code>Python</code> <code>Solidity</code> <code>TypeScript</code></td><td align="center"><b>44</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/Model-Bisect"><b>Model-Bisect</b></a></td><td>High-precision git bisect for ML models to pinpoint exact metric-regression commits</td><td><code>Python</code> <code>Docker</code> <code>CI/CD</code></td><td align="center"><b>57</b></td></tr>
+<tr><td><a href="https://github.com/harshitrajj23/NullTrace"><b>NullTrace</b></a></td><td>Deterministic, fail-closed deletion-audit pipeline verifying data erasure across logs &amp; DBs</td><td><code>Python</code> <code>Audit</code></td><td align="center"><b>59</b></td></tr>
+</table>
 
-```bash
-$ whoami
-Harshit Raj
-```
-
-Computer Science Engineering student at BMSIT, Bengaluru.
-
-I build full-stack applications, experiment with AI/ML, and explore the engineering behind scalable systems.
-
-- Building with Next.js, React, Node.js, and PostgreSQL
-- Exploring AI-powered applications and intelligent systems
-- Interested in backend architecture, DevOps, and cloud infrastructure
-- Learning through projects, hackathons, and real-world problem solving
-
-I care about building things that work beyond the demo.
-
----
-
-## `tech_stack`
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-
-### Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,supabase" />
-
-### Tools & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,linux" />
-
-</div>
-
----
-
-
-</div>
-
-### What I enjoy building
-
-- **AI applications:** Intelligent systems that solve practical problems.
-- **Backend systems:** APIs, databases, background jobs, and reliable architectures.
-- **Developer tools:** Tools that make development, testing, and debugging easier.
-
----
-
-## `achievements`
+## 🏆 Chunin Exam Honors
 
 - 🥈 **2nd Place — Thiran 2026 Cloudathon**
 - 🥉 **3rd Place — INcseption Hackathon**, among 93 first-year teams
 
----
-
-## `github_activity`
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshitrajj23&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitrajj23&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+<a href="https://github.com/harshitrajj23?tab=repositories"><b>→ See all 39 repositories</b></a>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshitrajj23&theme=github-compact&hide_border=true&area=true" />
+<img src="./rasengan-run.gif" alt="Naruto running with a rasengan" width="150"/>
 
-</div>
+### 🌃 My contribution village
 
----
+*Every commit raises another building — rebuilt automatically every day.*
 
-<div align="center">
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"/>
 
-### Build. Break. Learn. Repeat.
+<br/><br/>
 
-*Always working on something.*
+<!-- 💌 JOIN THE SQUAD -->
+<img src="./connect.svg?v=1" alt="Let's connect" width="100%"/>
+
+<a href="https://github.com/harshitrajj23"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
+<a href="https://harshit-s-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4aa8ff?style=for-the-badge&logo=vercel&logoColor=0b0d13" alt="Portfolio"/></a>
+<a href="mailto:hr9199274@gmail.com"><img src="https://img.shields.io/badge/Email-e2383f?style=for-the-badge&logo=gmail&logoColor=0b0d13" alt="Email"/></a>
+<a href="https://www.instagram.com/harshit_singhh007/"><img src="https://img.shields.io/badge/Instagram-c77dff?style=for-the-badge&logo=instagram&logoColor=0b0d13" alt="Instagram"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=harshitrajj23&color=ff7a1a&style=for-the-badge&label=VISITORS" alt="Profile views"/>
+
+<br/>
+
+<img src="./chibi-walk.gif" alt="Chibi Naruto walking" width="90"/>
+
+**Dattebayo — Build. Break. Learn. Repeat.** 🍥
 
 </div>
